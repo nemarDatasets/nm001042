@@ -1,0 +1,9 @@
+{
+  "TaskName": "meditation",
+  "SamplingFrequency": 250.0,
+  "NIRSChannelCount": 16,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 419.456,
+  "RecordingType": "continuous"
+}

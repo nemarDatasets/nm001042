@@ -1,0 +1,24 @@
+{
+  "Name": "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "EthicsApprovals": [
+    "Opinion of the Ethics Committee for Biomedical Research at Faculty of Electrical Engineering and Computer Science of VSB-TUO (Reference number: VSB/24/129126, 21. 10. 2024): Favourable opinion. The submitted project meets all required ethical standards. Ethical approval was obtained from the university's ethics committee with reference number: VSB/24/129126. and informed consent was collected from all participants. (vsb_tuo_thesis_pdf:https://dspace.vsb.cz/handle/10084/156897 (Appendix F pp. 161-163 & Appendix G p. 171, Reference VSB/24/129126) + elsevier_xml:10.1016/j.rineng.2025.106481)"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/17735691",
+    "https://doi.org/10.1016/j.rineng.2025.106481"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/17735691",
+      "DOI": "doi:10.5281/zenodo.17735691"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
