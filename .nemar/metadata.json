@@ -1,0 +1,92 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.17735691",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.rineng.2025.106481",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001042",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001042",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "481 MB (42 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset from a synchronized multimodal study of central-autonomic coupling during meditation and rest. The data are a re-release of the original Zenodo deposit (doi:10.5281/zenodo.17735691, 'Data for: Synchronized multimodal dataset for central-autonomic coupling in meditation and rest'), prepared for open sharing on NEMAR. Recordings are stored in SNIRF format with BIDS sidecar files. A related analysis of meditation-induced autonomic responses using electrodermal and heart rate variability features is described in Results in Engineering (doi:10.1016/j.rineng.2025.106481). Data were collected with approval from the ethics committee of VSB-TUO (reference VSB/24/129126) and with informed consent from all participants.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "meditation"
+    },
+    {
+      "term": "Autonomic Nervous System",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001341"
+    },
+    {
+      "term": "Meditation",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Heart Rate",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Galvanic Skin Response",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "central-autonomic coupling"
+    },
+    {
+      "term": "multimodal physiological recording"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "heart rate variability"
+    },
+    {
+      "term": "electrodermal activity"
+    }
+  ],
+  "source_hash": "1b44acb77194ece4966503fb33a645da813bf3ef689210c2e55de68a39c67b5b"
+}
