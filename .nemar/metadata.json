@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest",
-  "description": "A BIDS-formatted multimodal dataset of functional near-infrared spectroscopy (fNIRS) recorded with autonomic measures during meditation and rest. It supports investigation of coupling between central and autonomic nervous system activity. The data were released originally on Zenodo and reformatted for sharing on NEMAR under a CC-BY-4.0 license.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo release of multimodal recordings acquired during meditation and rest. It contains 41 frontal fNIRS recordings (HbR and HbO, 16 channels, 250 Hz) from 8 participants, each following a protocol of resting baseline, guided breathing meditation, and recovery. The dataset supports study of central-autonomic coupling; EEG, pulse, GSR, heart rate and questionnaire data of the original release are not included.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Tereza Hrncirova": {
@@ -75,16 +75,19 @@
       "term": "meditation"
     },
     {
+      "term": "hemoglobin"
+    },
+    {
       "term": "autonomic nervous system"
     },
     {
-      "term": "heart rate variability"
+      "term": "central-autonomic coupling"
     },
     {
-      "term": "electrodermal activity"
+      "term": "resting state"
     },
     {
-      "term": "multimodal physiological recording"
+      "term": "breathing"
     }
   ],
   "related_identifiers": [
@@ -123,5 +126,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bc17d866749afc6e0948476b9704b2934c872cf37f0f12ce98f6f3c31ab46df2"
+  "methods_description": "Each session comprised a 1 min resting baseline, 3 min guided breathing meditation, and 1 min recovery. fNIRS was recorded from the frontal region with four clusters of two receivers and eight transmitters at 250 Hz, yielding HbR and HbO series for 8 transmitter-receiver pairs. Series were converted unchanged to SNIRF as processed hemoglobin data.",
+  "source_hash": "cc5a0203278efed2185948353e82013945463e0e86d6b0e5a2b0841e430ce2be"
 }
