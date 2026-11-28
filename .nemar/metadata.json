@@ -1,9 +1,92 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest",
+  "description": "A BIDS-formatted multimodal dataset of functional near-infrared spectroscopy (fNIRS) recorded with autonomic measures during meditation and rest. It supports investigation of coupling between central and autonomic nervous system activity. The data were released originally on Zenodo and reformatted for sharing on NEMAR under a CC-BY-4.0 license.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Tereza Hrncirova": {
+      "orcid": "0009-0001-6560-058X",
+      "affiliations": [
+        {
+          "name": "Department of Cybernetics and Biomedical Engineering, VSB—Technical University of Ostrava, Czech Republic"
+        }
+      ]
+    },
+    "Martin Augustynek": {
+      "orcid": "0000-0002-0165-7317",
+      "affiliations": [
+        {
+          "name": "Department of Cybernetics and Biomedical Engineering, VSB—Technical University of Ostrava, Czech Republic"
+        }
+      ]
+    },
+    "Jan Kubicek": {
+      "orcid": "0000-0003-0185-422X",
+      "affiliations": [
+        {
+          "name": "Department of Cybernetics and Biomedical Engineering, VSB—Technical University of Ostrava, Czech Republic"
+        }
+      ]
+    },
+    "Juliana Alexandra Knocikova": {
+      "orcid": "0000-0003-4638-134X",
+      "affiliations": [
+        {
+          "name": "Department of Cybernetics and Biomedical Engineering, VSB—Technical University of Ostrava, Czech Republic"
+        },
+        {
+          "name": "Institute of Medical Biophysics and Medical Informatics, Department of Laboratory Medicine, Faculty of Medicine, University of Ostrava"
+        }
+      ]
+    },
+    "Jana Bahrova": {
+      "orcid": "0009-0003-7175-6905",
+      "affiliations": [
+        {
+          "name": "Department of Cybernetics and Biomedical Engineering, VSB—Technical University of Ostrava, Czech Republic"
+        }
+      ]
+    },
+    "Tomas Zemcik": {
+      "orcid": "0000-0002-3093-4600",
+      "affiliations": [
+        {
+          "name": "Department of Cybernetics and Biomedical Engineering, VSB—Technical University of Ostrava, Czech Republic"
+        }
+      ]
+    },
+    "Malcik Malcik": {
+      "orcid": "0000-0003-2898-0250",
+      "affiliations": [
+        {
+          "name": "Department of Social Sciences, VSB–Technical University of Ostrava, Ostrava, Czech Republic"
+        }
+      ]
+    }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "meditation"
+    },
+    {
+      "term": "autonomic nervous system"
+    },
+    {
+      "term": "heart rate variability"
+    },
+    {
+      "term": "electrodermal activity"
+    },
+    {
+      "term": "multimodal physiological recording"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.17735691",
@@ -26,14 +109,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "481 MB (42 files)"
   ],
@@ -43,50 +123,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset from a synchronized multimodal study of central-autonomic coupling during meditation and rest. The data are a re-release of the original Zenodo deposit (doi:10.5281/zenodo.17735691, 'Data for: Synchronized multimodal dataset for central-autonomic coupling in meditation and rest'), prepared for open sharing on NEMAR. Recordings are stored in SNIRF format with BIDS sidecar files. A related analysis of meditation-induced autonomic responses using electrodermal and heart rate variability features is described in Results in Engineering (doi:10.1016/j.rineng.2025.106481). Data were collected with approval from the ethics committee of VSB-TUO (reference VSB/24/129126) and with informed consent from all participants.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "meditation"
-    },
-    {
-      "term": "Autonomic Nervous System",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001341"
-    },
-    {
-      "term": "Meditation",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Heart Rate",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Galvanic Skin Response",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "central-autonomic coupling"
-    },
-    {
-      "term": "multimodal physiological recording"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "heart rate variability"
-    },
-    {
-      "term": "electrodermal activity"
-    }
-  ],
-  "source_hash": "1b44acb77194ece4966503fb33a645da813bf3ef689210c2e55de68a39c67b5b"
+  "source_hash": "bc17d866749afc6e0948476b9704b2934c872cf37f0f12ce98f6f3c31ab46df2"
 }
