@@ -1,2 +1,6 @@
+1.0.1 2026-11-28
+  - DatasetType set to derivative: the release holds HbR/HbO series, not intensities; the release's documentation is quoted in GeneratedBy and README.
+  - EthicsApprovals now quotes the two sources separately and verbatim, and the README says which of them describes this measurement campaign.
+  - README rewritten from the source; the assumed order of the 16 rows across transmitter-receiver pairs is stated as an assumption. No data values were changed in version 1.0.0 (checked: the source files have no missing values).
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).

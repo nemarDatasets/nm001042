@@ -1,13 +1,42 @@
 # Synchronized multimodal dataset for central-autonomic coupling in meditation and rest
 
-BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+NEMAR BIDS-NIRS copy of a public data release (Zenodo 17735691), converted to SNIRF. Please cite the original release and paper.
 
-## Source & Attribution
+## Dataset type: derivative
 
-- **Source URL:** https://zenodo.org/records/17735691
-- **Source DOI:** 10.5281/zenodo.17735691
-- **License:** CC-BY-4.0
+- The release's session files hold deoxy- and oxyhemoglobin series (HbR/HbO) as output by the acquisition system, not light intensities.
+- dataset_description.json therefore says DatasetType "derivative". The series are those of the release folder `original_data_and_metada` (the release also has separately filtered data, which are not used here).
 
-## Ethics Approval
+## Processing applied before release (as described by the source)
 
-> Opinion of the Ethics Committee for Biomedical Research at Faculty of Electrical Engineering and Computer Science of VSB-TUO (Reference number: VSB/24/129126, 21. 10. 2024): Favourable opinion. The submitted project meets all required ethical standards. Ethical approval was obtained from the university's ethics committee with reference number: VSB/24/129126. and informed consent was collected from all participants. (vsb_tuo_thesis_pdf:https://dspace.vsb.cz/handle/10084/156897 (Appendix F pp. 161-163 & Appendix G p. 171, Reference VSB/24/129126) + elsevier_xml:10.1016/j.rineng.2025.106481)
+- Quoted from About_dataset in the release: "Row 1 contains time in seconds; the sampling frequency for all rows is 250 Hz. Rows 2-17 (16 rows) correspond to fNIRS data recorded from the frontal region of the head. The fNIRS system consists of four clusters with two receivers (R1 and R2) and eight transmitters (T1-T8), forming measurement pairs R1:T1-T4 and R2:T5-T8. Eight rows represent the 8 channels of HbR (deoxygenated hemoglobin) - odd-numbered channels, and eight rows represent the 8 channels of HbO (oxygenated hemoglobin) - even-numbered channels."
+- The release does not describe how HbR/HbO were computed from the optical signal, and gives no wavelengths. The Zenodo description says: "The release provides raw and minimally processed signals".
+
+## Contents of this copy
+
+- 41 recordings from 8 participants (p1 to p8), about 4 to 8 minutes each at 250 Hz, written as runs of the BIDS task `meditation` in the sorted order of the release's session folders. The Zenodo description speaks of 40 recordings (five sessions each); the release folder holds 41 session files.
+- Session protocol, from the Zenodo description: "1 min resting baseline, 3 min guided breathing meditation, and 1 min recovery". No events are converted (the release keeps phase markers in separate CSV files).
+- Not included: EEG, pulse waveform, GSR, heart rate and questionnaire data of the release.
+
+## Channels, optodes and units
+
+- 16 series per recording: HbR and HbO for 8 transmitter-receiver pairs. Following the release's documentation, odd rows are HbR and even rows are HbO, and the pairs are R1:T1-T4 and R2:T5-T8; they are written with transmitters as sources S1-S8 and receivers as detectors D1-D2.
+- The documentation does not say explicitly which pair each of the 16 rows belongs to; the converter assumed the rows run through T1 to T8 in order, two rows (HbR, HbO) per pair. This order is an assumption.
+- optodes.tsv coordinates are n/a (the release shows the layout only as a figure). Units: not stated by the release; channels.tsv units are n/a.
+
+## Source and licence
+
+- Repository: Zenodo, https://doi.org/10.5281/zenodo.17735691 ("Data for: Synchronized multimodal dataset for central-autonomic coupling in meditation and rest")
+- Creators: Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, Jana Bahrova, Tomas Zemcik, Malcik Malcik
+- Licence stated by Zenodo: CC-BY-4.0
+
+## Ethics
+
+- The Zenodo record itself carries no ethics statement. The approval is documented in the first author's diploma thesis on this measurement campaign: "Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126" (The study was approved by the Ethics Committee, reference number VSB/24/129126; VSB - Technical University of Ostrava, 2025, http://hdl.handle.net/10084/156897, section 5.1.4, with the committee's opinion and the consent form in its appendices).
+- A paper by the same group cites the same approval: "Ethical approval was obtained from the university's ethics committee with reference number: VSB/24/129126. and informed consent was collected from all participants" (doi:10.1016/j.rineng.2025.106481). That paper reports a different sample (14 participants), so it is given as supporting evidence, not as the description of this dataset.
+
+## Conversion notes
+
+- Rows 2-17 of each session file were written to SNIRF as processed HbR/HbO (dataType 99999); values are unchanged (the source files contain no missing values).
+- No wavelengths are stored in the SNIRF files because the release holds concentrations, not intensities; readers that require wavelengths (for example mne.io.read_raw_snirf) will not open them, h5py or a SNIRF library will.
+- Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).
