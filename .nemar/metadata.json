@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo release of multimodal recordings acquired during meditation and rest. It contains 41 frontal fNIRS recordings (HbR and HbO, 16 channels, 250 Hz) from 8 participants, each following a protocol of resting baseline, guided breathing meditation, and recovery. The dataset supports study of central-autonomic coupling; EEG, pulse, GSR, heart rate and questionnaire data of the original release are not included.",
+  "description": "This dataset provides frontal-cortex fNIRS recordings (oxy- and deoxyhemoglobin concentration series, 16 channels at 250 Hz) from 8 participants during resting baseline, guided breathing meditation, and recovery. It is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release of a synchronized multimodal dataset designed to study central-autonomic coupling. The copy contains 41 recordings and omits the EEG, pulse, GSR, heart rate and questionnaire data of the original release.",
+  "methods_description": "Each session comprised a 1 min resting baseline, 3 min guided breathing meditation, and 1 min recovery. fNIRS was recorded from the frontal region using four clusters with two receivers and eight transmitters (pairs R1:T1-T4 and R2:T5-T8) at 250 Hz, yielding HbR and HbO series per pair as output by the acquisition system.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -87,7 +88,7 @@
       "term": "resting state"
     },
     {
-      "term": "breathing"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -126,6 +127,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Each session comprised a 1 min resting baseline, 3 min guided breathing meditation, and 1 min recovery. fNIRS was recorded from the frontal region with four clusters of two receivers and eight transmitters at 250 Hz, yielding HbR and HbO series for 8 transmitter-receiver pairs. Series were converted unchanged to SNIRF as processed hemoglobin data.",
-  "source_hash": "cc5a0203278efed2185948353e82013945463e0e86d6b0e5a2b0841e430ce2be"
+  "source_hash": "12e5262d89eed4a09b69a0c4d7610a4231298271ce194d59dd09ae7b977fbf32"
 }
