@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest",
-  "description": "This dataset provides frontal-cortex fNIRS recordings (oxy- and deoxyhemoglobin concentration series, 16 channels at 250 Hz) from 8 participants during resting baseline, guided breathing meditation, and recovery. It is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release of a synchronized multimodal dataset designed to study central-autonomic coupling. The copy contains 41 recordings and omits the EEG, pulse, GSR, heart rate and questionnaire data of the original release.",
-  "methods_description": "Each session comprised a 1 min resting baseline, 3 min guided breathing meditation, and 1 min recovery. fNIRS was recorded from the frontal region using four clusters with two receivers and eight transmitters (pairs R1:T1-T4 and R2:T5-T8) at 250 Hz, yielding HbR and HbO series per pair as output by the acquisition system.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release of frontal fNIRS recordings acquired during guided breathing meditation and rest. It contains 41 recordings from 8 participants, each with 16 channels of oxygenated and deoxygenated hemoglobin series sampled at 250 Hz. The original release was designed to study central-autonomic coupling, and this copy retains only the fNIRS data from the original multimodal collection.",
+  "methods_description": "Frontal fNIRS was recorded at 250 Hz using four clusters with two receivers and eight transmitters, giving 8 HbR and 8 HbO channels. Each session consisted of a 1 min resting baseline, 3 min guided breathing meditation, and 1 min recovery. HbR/HbO series were taken as output by the acquisition system and converted to SNIRF without further signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -82,9 +82,6 @@
       "term": "autonomic nervous system"
     },
     {
-      "term": "central-autonomic coupling"
-    },
-    {
       "term": "resting state"
     },
     {
@@ -119,7 +116,7 @@
     "nirs"
   ],
   "sizes": [
-    "481 MB (42 files)"
+    "960 MB (83 files)"
   ],
   "formats": [
     ".json",
@@ -127,5 +124,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "12e5262d89eed4a09b69a0c4d7610a4231298271ce194d59dd09ae7b977fbf32"
+  "source_hash": "003d3e80033d73eab48cbfc72841c7f1230adf6158c09f2b96792bd04d7494eb"
 }
