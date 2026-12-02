@@ -1,3 +1,7 @@
+1.0.4 2026-12-02
+  - Remove stale no-licence boilerplate from README (upstream Zenodo record is CC-BY-4.0).
+  - Bump Version to 1.0.4.
+
 1.0.3 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
