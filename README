@@ -12,6 +12,17 @@ NEMAR BIDS-NIRS copy of a public data release (Zenodo 17735691), converted to SN
 - Quoted from About_dataset in the release: "Row 1 contains time in seconds; the sampling frequency for all rows is 250 Hz. Rows 2-17 (16 rows) correspond to fNIRS data recorded from the frontal region of the head. The fNIRS system consists of four clusters with two receivers (R1 and R2) and eight transmitters (T1-T8), forming measurement pairs R1:T1-T4 and R2:T5-T8. Eight rows represent the 8 channels of HbR (deoxygenated hemoglobin) - odd-numbered channels, and eight rows represent the 8 channels of HbO (oxygenated hemoglobin) - even-numbered channels."
 - The release does not describe how HbR/HbO were computed from the optical signal, and gives no wavelengths. The Zenodo description says: "The release provides raw and minimally processed signals".
 
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126. [English: The study was approved by the Ethics Committee, reference number VSB/24/129126.] (T. Hrnčířová, diploma thesis, VSB - Technical University of Ostrava, 2025, section 5.1.4, http://hdl.handle.net/10084/156897; the thesis appendices hold the committee's opinion and the consent form); Ethical approval was obtained from the university's ethics committee with reference number: VSB/24/129126. and informed consent was collected from all participants. (Bahrova et al. 2025, Results in Engineering, doi:10.1016/j.rineng.2025.106481, a paper by the same group citing the same approval).
+
+
+## At a glance
+
+- 8 participant(s); 41 SNIRF recording(s); task(s): meditation; sampling 250.0 Hz (conversion is signal-identical; details in Conversion below).
+
 ## Contents of this copy
 
 - 41 recordings from 8 participants (p1 to p8), about 4 to 8 minutes each at 250 Hz, written as runs of the BIDS task `meditation` in the sorted order of the release's session folders. The Zenodo description speaks of 40 recordings (five sessions each); the release folder holds 41 session files.
@@ -23,6 +34,11 @@ NEMAR BIDS-NIRS copy of a public data release (Zenodo 17735691), converted to SN
 - 16 series per recording: HbR and HbO for 8 transmitter-receiver pairs. Following the release's documentation, odd rows are HbR and even rows are HbO, and the pairs are R1:T1-T4 and R2:T5-T8; they are written with transmitters as sources S1-S8 and receivers as detectors D1-D2.
 - The documentation does not say explicitly which pair each of the 16 rows belongs to; the converter assumed the rows run through T1 to T8 in order, two rows (HbR, HbO) per pair. This order is an assumption.
 - optodes.tsv coordinates are n/a (the release shows the layout only as a figure). Units: not stated by the release; channels.tsv units are n/a.
+
+
+## Citation and contact
+
+Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, Jana Bahrova, Tomas Zemcik, Malcik Malcik. "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest". https://zenodo.org/records/17735691. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source and licence
 
