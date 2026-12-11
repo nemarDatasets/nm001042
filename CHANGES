@@ -1,3 +1,6 @@
+1.0.5  2026-12-11
+  - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
+
 1.0.4 2026-12-02
   - Remove stale no-licence boilerplate from README (upstream Zenodo record is CC-BY-4.0).
   - Bump Version to 1.0.4.
