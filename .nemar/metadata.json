@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest",
-  "description": "This dataset provides a BIDS-NIRS (SNIRF) conversion of a public Zenodo release of synchronized multimodal recordings acquired during guided breathing meditation and rest. It contains frontal fNIRS oxy- and deoxyhemoglobin series (16 channels, 250 Hz) from 8 participants across 41 recordings. The data support research on coupling between central and autonomic nervous system activity during meditation.",
-  "methods_description": "Each session followed a protocol of 1 min resting baseline, 3 min guided breathing meditation, and 1 min recovery. fNIRS was recorded from the frontal region with four clusters of two receivers and eight transmitters (pairs R1:T1-T4 and R2:T5-T8) at 250 Hz, yielding HbR and HbO series for 8 channel pairs.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo release of frontal functional near-infrared spectroscopy recordings acquired during guided breathing meditation and rest. It contains 41 recordings from 8 participants, each with oxy- and deoxyhemoglobin (HbO/HbR) series for 8 source-detector pairs sampled at 250 Hz. The original release also holds EEG, pulse, GSR and heart rate data for studying central-autonomic coupling, but only the fNIRS signals are included in this copy.",
+  "methods_description": "Each session followed a protocol of 1 min resting baseline, 3 min guided breathing meditation and 1 min recovery. fNIRS was recorded from the frontal region with four clusters of two receivers and eight transmitters at 250 Hz. HbR and HbO series are stored as output by the acquisition system. The conversion to SNIRF did not change the signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -123,10 +123,12 @@
     "960 MB (83 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0b22e1400f281245bf51698535e4e517d128e80bc86a80d77a5dd866cb080101"
+  "source_hash": "59517e5563708b8d20b1bb9599e4d949b2fe931ccdcc52adefd73ad5e73d272e"
 }
