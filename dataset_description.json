@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "Authors": [
     "Tereza Hrncirova",
     "Martin Augustynek",
@@ -14,11 +14,10 @@
     "Malcik Malcik"
   ],
   "EthicsApprovals": [
-    "Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126. [English: The study was approved by the Ethics Committee, reference number VSB/24/129126.] (T. Hrnčířová, diploma thesis, VSB - Technical University of Ostrava, 2025, section 5.1.4, http://hdl.handle.net/10084/156897; the thesis appendices hold the committee's opinion and the consent form)",
-    "Ethical approval was obtained from the university's ethics committee with reference number: VSB/24/129126. and informed consent was collected from all participants. (Bahrova et al. 2025, Results in Engineering, doi:10.1016/j.rineng.2025.106481, a paper by the same group citing the same approval)"
+    "Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126. [English: The study was approved by the Ethics Committee, reference number VSB/24/129126.] (T. Hrnčířová, diploma thesis, VSB - Technical University of Ostrava, 2025, section 5.1.4, http://hdl.handle.net/10084/156897; the thesis appendices hold the committee's opinion and the consent form)"
   ],
   "ReferencesAndLinks": [
-    "https://zenodo.org/records/17735691",
+    "https://zenodo.org/records/17735692",
     "https://doi.org/10.1016/j.rineng.2025.106481"
   ],
   "SourceDatasets": [

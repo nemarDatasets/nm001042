@@ -1,28 +1,36 @@
-1.0.6  2026-12-20
-  - Pinned SourceDatasets to Zenodo v1 DOI 10.5281/zenodo.17735692 (was the all-versions concept DOI) and stated the converted archive (original_data_and_metada.zip) in README; removed abridged LICENSE file.
+1.0.7	2026-12-20
+  - Added the official NEMAR CC-BY-4.0 LICENSE file (matches License in dataset_description.json); README lists it in a new Directory layout section.
+  - EthicsApprovals: removed the second quote, from the Results in Engineering paper, because that paper reports a different sample (14 participants); the first quote, from the diploma thesis on this measurement campaign, is kept.
+  - README: exact recording counts and durations (219.6 to 502.9 s), SourceDatasets DOI wording (v1 DOI 10.5281/zenodo.17735692 used throughout), and removed a claim about MNE and pysnirf2 validation that was not re-run.
+  - Bump Version to 1.0.7.
 
-1.0.5  2026-12-11
+1.0.6	2026-12-20
+  - Pinned SourceDatasets to Zenodo v1 DOI 10.5281/zenodo.17735692 (was the all-versions concept DOI) and stated the converted archive (original_data_and_metada.zip) in README.
+
+1.0.5	2026-12-11
   - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
 
-1.0.4 2026-12-02
+1.0.4	2026-12-02
   - Remove stale no-licence boilerplate from README (upstream Zenodo record is CC-BY-4.0).
   - Bump Version to 1.0.4.
 
-1.0.3 2026-12-02
+1.0.3	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-28
+1.0.2	2026-11-28
   - SNIRF files: probe/wavelengths set to the placeholder [0, 0] (the source states no wavelengths) so that readers which require the field can open the files.
   - SNIRF files: HbO/HbR columns in /nirs/data1 reordered by source-detector pair. channels.tsv rows follow the same order.
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.1 2026-11-28
+
+1.0.1	2026-11-28
   - DatasetType set to derivative: the release holds HbR/HbO series, not intensities; the release's documentation is quoted in GeneratedBy and README.
   - EthicsApprovals now quotes the two sources separately and verbatim, and the README says which of them describes this measurement campaign.
   - README rewritten from the source; the assumed order of the 16 rows across transmitter-receiver pairs is stated as an assumption. No data values were changed in version 1.0.0 (checked: the source files have no missing values).
-1.0.0 2026-11-27
+
+1.0.0	2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).

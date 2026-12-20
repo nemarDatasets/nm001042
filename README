@@ -1,6 +1,6 @@
 # Data for: Synchronized multimodal dataset for central–autonomic coupling in meditation and rest
 
-NEMAR BIDS-NIRS copy of a public data release (Zenodo v1, record 17735692; concept DOI 10.5281/zenodo.17735691), converted to SNIRF. Please cite the original release and paper.
+NEMAR BIDS-NIRS copy of a public data release (Zenodo v1, record 17735692, DOI 10.5281/zenodo.17735692), converted to SNIRF. Please cite the original release and paper.
 
 ## Dataset type: derivative
 
@@ -15,8 +15,8 @@ NEMAR BIDS-NIRS copy of a public data release (Zenodo v1, record 17735692; conce
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Redistribution is permitted under the upstream CC-BY-4.0 license (Zenodo v1, 10.5281/zenodo.17735692).
-- Ethics approvals recorded in dataset_description.json: Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126. [English: The study was approved by the Ethics Committee, reference number VSB/24/129126.] (T. Hrnčířová, diploma thesis, VSB - Technical University of Ostrava, 2025, section 5.1.4, http://hdl.handle.net/10084/156897; the thesis appendices hold the committee's opinion and the consent form); Ethical approval was obtained from the university's ethics committee with reference number: VSB/24/129126. and informed consent was collected from all participants. (Bahrova et al. 2025, Results in Engineering, doi:10.1016/j.rineng.2025.106481, a paper by the same group citing the same approval).
+- Licence recorded for this deposit: CC-BY-4.0. Redistribution is permitted under the upstream CC-BY-4.0 license (Zenodo v1, 10.5281/zenodo.17735692). The full license text is in the file `LICENSE`.
+- Ethics approval recorded in dataset_description.json (`EthicsApprovals`): Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126. [English: The study was approved by the Ethics Committee, reference number VSB/24/129126.] (T. Hrnčířová, diploma thesis, VSB - Technical University of Ostrava, 2025, section 5.1.4, http://hdl.handle.net/10084/156897; the thesis appendices hold the committee's opinion and the consent form). The same group's Results in Engineering paper is not quoted there, because it reports a different sample.
 
 
 ## At a glance
@@ -25,8 +25,8 @@ NEMAR BIDS-NIRS copy of a public data release (Zenodo v1, record 17735692; conce
 
 ## Contents of this copy
 
-- 41 recordings from 8 participants (p1 to p8), about 4 to 8 minutes each at 250 Hz, written as runs of the BIDS task `meditation` in the sorted order of the release's session folders. The Zenodo description speaks of 40 recordings (five sessions each); the release folder holds 41 session files.
-- Session protocol, from the Zenodo description: "1 min resting baseline, 3 min guided breathing meditation, and 1 min recovery". No events are converted (the release keeps phase markers in separate CSV files).
+- 41 recordings from 8 participants (sub-01 to sub-08; sub-05 has 6 runs, the others 5 each), 219.6 to 502.9 s each at 250 Hz, written as runs of the BIDS task `meditation` in the sorted order of the release's session folders. The Zenodo description speaks of 40 recordings (five sessions each); the release folder holds 41 session files.
+- Session protocol (the Zenodo description; the recording durations above show that sessions vary in length): "1 min resting baseline, 3 min guided breathing meditation, and 1 min recovery". No events are converted (the release keeps phase markers in separate CSV files).
 - Not included: EEG, pulse waveform, GSR, heart rate and questionnaire data of the release.
 
 ## Channels, optodes and units
@@ -49,18 +49,32 @@ Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, J
 ## Ethics
 
 - The Zenodo record itself carries no ethics statement. The approval is documented in the first author's diploma thesis on this measurement campaign: "Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126" (The study was approved by the Ethics Committee, reference number VSB/24/129126; VSB - Technical University of Ostrava, 2025, http://hdl.handle.net/10084/156897, section 5.1.4, with the committee's opinion and the consent form in its appendices).
-- A paper by the same group cites the same approval: "Ethical approval was obtained from the university's ethics committee with reference number: VSB/24/129126. and informed consent was collected from all participants" (doi:10.1016/j.rineng.2025.106481). That paper reports a different sample (14 participants), so it is given as supporting evidence, not as the description of this dataset.
+- A paper by the same group (doi:10.1016/j.rineng.2025.106481) cites the same committee approval, but reports a different sample (14 participants), so its sentence is not quoted in `EthicsApprovals`.
 
 ## Conversion notes
 
 - Rows 2-17 of each session file were written to SNIRF as processed HbR/HbO (dataType 99999); values are unchanged (the source files contain no missing values).
 - Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).
+
 ## SNIRF container notes
 - `/nirs/probe/wavelengths` holds `[0, 0]`. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example `mne.io.read_raw_snirf`) require the field before they open a file of concentrations.
 - HbO and HbR are in `/nirs/data1`, ordered by source-detector pair. No value was changed.
 - Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
-- All 41 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+- Opening the 41 files with `mne.io.read_raw_snirf` or validating them with pysnirf2 was not re-run for this version; the data arrays are not changed from version 1.0.6.
+
+## Directory layout
+
+- `README`: this file.
+- `LICENSE`: the official NEMAR CC-BY-4.0 license text (matches `License` in dataset_description.json).
+- `CHANGES`: version history.
+- `dataset_description.json`: BIDS dataset metadata, including `SourceDatasets` and `EthicsApprovals`.
+- `participants.tsv`: the 8 participants (sub-01 to sub-08).
+- `.bidsignore`, `.gitattributes`, `.gitignore`: repository and BIDS-ignore configuration.
+- `.github/workflows/`: the CI workflows (BIDS validation, version check, PR merge).
+- `.nemar/metadata.json`: NEMAR publication metadata.
+- `derivatives/neuralreport/`: NeuralReport QC summary (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
+- `sub-01/` to `sub-08/nirs/`: per subject, `sub-XX_coordsystem.json`, `sub-XX_optodes.tsv`, and for each run `sub-XX_task-meditation_run-NN_nirs.snirf`, `..._nirs.json` and `..._channels.tsv` (41 recordings in total: sub-05 has 6 runs, the others 5 each).
 
 ## Source archive and release version
 
-Imported from Zenodo release v1 (DOI 10.5281/zenodo.17735692; the all-versions concept DOI is 10.5281/zenodo.17735691). Only the archive `original_data_and_metada.zip` was converted (HbR/HbO series, modality fNIRS/SNIRF). The separately filtered archive `processed_data.zip` was not used.
+Imported from Zenodo release v1 (DOI 10.5281/zenodo.17735692). Only the archive `original_data_and_metada.zip` was converted (HbR/HbO series, modality fNIRS/SNIRF). The separately filtered archive `processed_data.zip` was not used.
