@@ -1,3 +1,7 @@
+1.0.8	2026-12-20
+  - Removed the leftover placeholder author entry ("Original Dataset Authors (see SourceDatasets)") from .nemar/metadata.json "authors"; the authors now match dataset_description.json "Authors".
+  - Bump Version to 1.0.8.
+
 1.0.7	2026-12-20
   - Added the official NEMAR CC-BY-4.0 LICENSE file (matches License in dataset_description.json); README lists it in a new Directory layout section.
   - EthicsApprovals: removed the second quote, from the Results in Engineering paper, because that paper reports a different sample (14 participants); the first quote, from the diploma thesis on this measurement campaign, is kept.
