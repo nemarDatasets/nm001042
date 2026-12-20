@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: Synchronized multimodal dataset for central–autonomic coupling in meditation and rest",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a public multimodal release on central-autonomic coupling during guided breathing meditation and rest. It contains frontal fNIRS recordings of oxy- and deoxyhemoglobin (HbO/HbR) at 250 Hz from 8 participants across 41 sessions. Each session includes a resting baseline, a guided breathing meditation, and a recovery phase.",
-  "methods_description": "Frontal fNIRS was recorded with four clusters of two receivers and eight transmitters (16 HbR/HbO series) at 250 Hz. Each session consisted of a 1 min resting baseline, 3 min guided breathing meditation, and 1 min recovery. The HbR/HbO series from the release's original data folder were converted to SNIRF without added signal processing.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo release of frontal fNIRS recordings from 8 participants during a meditation protocol. The protocol had a resting baseline, guided breathing meditation, and a recovery phase. It contains 41 recordings of oxy- and deoxyhemoglobin (HbO/HbR) series for 16 channels, sampled at 250 Hz. The original release also covers EEG, pulse, GSR and heart-rate data to study central–autonomic coupling, but only the fNIRS series are converted here.",
+  "methods_description": "fNIRS was recorded over the frontal region with four clusters of two receivers and eight transmitters (pairs R1:T1-T4 and R2:T5-T8) at 250 Hz. The session protocol was a 1 min resting baseline, 3 min guided breathing meditation and 1 min recovery. HbR/HbO series from the release's original_data folder were converted to SNIRF without further signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -73,29 +73,26 @@
       "term": "fNIRS"
     },
     {
-      "term": "meditation"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Meditation",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "autonomic nervous system"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
     },
     {
       "term": "hemoglobin"
     },
     {
-      "term": "breathing meditation"
+      "term": "Autonomic Nervous System",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001341"
+    },
+    {
+      "term": "central-autonomic coupling"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.17735691",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
     {
       "identifier": "10.1016/j.rineng.2025.106481",
       "identifier_type": "DOI",
@@ -133,5 +130,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "62cf07cc9c78f15cf8dd00bec096ac362c3947d0f149ead92efa4c1cff867f30"
+  "source_hash": "ba2701a5727274182d7f494dc7b2091bfd0190572d95e05d5eb28cc149ba8dc1"
 }
