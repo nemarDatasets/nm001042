@@ -1,6 +1,6 @@
 # Synchronized multimodal dataset for central-autonomic coupling in meditation and rest
 
-NEMAR BIDS-NIRS copy of a public data release (Zenodo 17735691), converted to SNIRF. Please cite the original release and paper.
+NEMAR BIDS-NIRS copy of a public data release (Zenodo v1, record 17735692; concept DOI 10.5281/zenodo.17735691), converted to SNIRF. Please cite the original release and paper.
 
 ## Dataset type: derivative
 
@@ -15,7 +15,7 @@ NEMAR BIDS-NIRS copy of a public data release (Zenodo 17735691), converted to SN
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Redistribution is permitted under the upstream CC-BY-4.0 license (Zenodo 10.5281/zenodo.17735691).
+- Licence recorded for this deposit: CC-BY-4.0. Redistribution is permitted under the upstream CC-BY-4.0 license (Zenodo v1, 10.5281/zenodo.17735692).
 - Ethics approvals recorded in dataset_description.json: Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126. [English: The study was approved by the Ethics Committee, reference number VSB/24/129126.] (T. Hrnčířová, diploma thesis, VSB - Technical University of Ostrava, 2025, section 5.1.4, http://hdl.handle.net/10084/156897; the thesis appendices hold the committee's opinion and the consent form); Ethical approval was obtained from the university's ethics committee with reference number: VSB/24/129126. and informed consent was collected from all participants. (Bahrova et al. 2025, Results in Engineering, doi:10.1016/j.rineng.2025.106481, a paper by the same group citing the same approval).
 
 
@@ -38,11 +38,11 @@ NEMAR BIDS-NIRS copy of a public data release (Zenodo 17735691), converted to SN
 
 ## Citation and contact
 
-Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, Jana Bahrova, Tomas Zemcik, Malcik Malcik. "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest". https://zenodo.org/records/17735691. This deposit is a signal-identical BIDS conversion of that release.
+Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, Jana Bahrova, Tomas Zemcik, Malcik Malcik. "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest". https://zenodo.org/records/17735692. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source and licence
 
-- Repository: Zenodo, https://doi.org/10.5281/zenodo.17735691 ("Data for: Synchronized multimodal dataset for central-autonomic coupling in meditation and rest")
+- Repository: Zenodo, https://doi.org/10.5281/zenodo.17735692 ("Data for: Synchronized multimodal dataset for central-autonomic coupling in meditation and rest")
 - Creators: Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, Jana Bahrova, Tomas Zemcik, Malcik Malcik
 - Licence stated by Zenodo: CC-BY-4.0
 
@@ -60,3 +60,7 @@ Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, J
 - HbO and HbR are in `/nirs/data1`, ordered by source-detector pair. No value was changed.
 - Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
 - All 41 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## Source archive and release version
+
+Imported from Zenodo release v1 (DOI 10.5281/zenodo.17735692; the all-versions concept DOI is 10.5281/zenodo.17735691). Only the archive `original_data_and_metada.zip` was converted (HbR/HbO series, modality fNIRS/SNIRF). The separately filtered archive `processed_data.zip` was not used.

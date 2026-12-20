@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "Authors": [
     "Tereza Hrncirova",
     "Martin Augustynek",
@@ -23,11 +23,12 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://zenodo.org/records/17735691",
-      "DOI": "10.5281/zenodo.17735691"
+      "URL": "https://zenodo.org/records/17735692",
+      "DOI": "10.5281/zenodo.17735692",
+      "Version": "v1"
     }
   ],
-  "HowToAcknowledge": "Please cite the Zenodo release (doi:10.5281/zenodo.17735691).",
+  "HowToAcknowledge": "Please cite the Zenodo release (doi:10.5281/zenodo.17735692).",
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",

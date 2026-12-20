@@ -1,3 +1,6 @@
+1.0.6  2026-12-20
+  - Pinned SourceDatasets to Zenodo v1 DOI 10.5281/zenodo.17735692 (was the all-versions concept DOI) and stated the converted archive (original_data_and_metada.zip) in README; removed abridged LICENSE file.
+
 1.0.5  2026-12-11
   - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
 
