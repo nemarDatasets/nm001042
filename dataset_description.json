@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.9",
+  "Version": "1.0.10",
   "Authors": [
     "Tereza Hrncirova",
     "Martin Augustynek",
@@ -36,7 +36,7 @@
       "Description": "HbR/HbO series as stored in the release's per-session MATLAB files (folder original_data_and_metada); this copy converts those series, not light intensities. About_dataset of the release: 'Row 1 contains time in seconds; the sampling frequency for all rows is 250 Hz. Rows 2-17 (16 rows) correspond to fNIRS data recorded from the frontal region of the head. The fNIRS system consists of four clusters with two receivers (R1 and R2) and eight transmitters (T1-T8), forming measurement pairs R1:T1-T4 and R2:T5-T8. Eight rows represent the 8 channels of HbR (deoxygenated hemoglobin) - odd-numbered channels, and eight rows represent the 8 channels of HbO (oxygenated hemoglobin) - even-numbered channels.' The release does not describe how the device computed HbR/HbO. The release's separately filtered and segmented versions (processed_data) are not used."
     },
     {
-      "Name": "nemar-digestion-framework fNIRS converter",
+      "Name": "BIDS-NIRS SNIRF converter",
       "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
     }
   ]
