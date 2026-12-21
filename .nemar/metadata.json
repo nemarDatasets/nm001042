@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: Synchronized multimodal dataset for central–autonomic coupling in meditation and rest",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo release of frontal fNIRS recordings (HbR and HbO series) from 8 participants. Participants took part in repeated sessions of a protocol with resting baseline, guided breathing meditation and recovery. The original release is a synchronized multimodal dataset for studying central-autonomic coupling in meditation and rest. This copy contains only the fNIRS hemoglobin series.",
-  "methods_description": "fNIRS was recorded at 250 Hz from the frontal region with four clusters of two receivers and eight transmitters, giving 8 HbR and 8 HbO channels. Each session consisted of a 1 min resting baseline, 3 min guided breathing meditation and 1 min recovery. The HbR/HbO series are those output by the acquisition system.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public Zenodo release of synchronized multimodal recordings of central–autonomic coupling during guided breathing meditation and rest. It contains 41 frontal fNIRS recordings (HbR and HbO, 16 series at 250 Hz) from 8 healthy adults. Each session follows a 1-minute baseline, 3-minute guided breathing meditation, and 1-minute recovery protocol. EEG, pulse, GSR, heart rate and questionnaire data of the original release are not included.",
+  "methods_description": "Recordings were made with a g.Nautilus fNIRS system with 8 LED transmitters and 2 photodetectors, giving 16 frontal channels (HbR and HbO) sampled at 250 Hz in MATLAB/Simulink. Each session consisted of a 1-minute resting baseline, 3 minutes of guided breathing meditation, and 1 minute of recovery. The original session files were converted to SNIRF without changing any signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -75,16 +75,18 @@
       "term": "meditation"
     },
     {
+      "term": "Autonomic Nervous System",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001341"
+    },
+    {
       "term": "hemoglobin"
     },
     {
-      "term": "autonomic nervous system"
+      "term": "breathing"
     },
     {
       "term": "central-autonomic coupling"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -125,5 +127,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4d784fe22182a08ed3da46dce0dbf7f9056af6fc6359886af7907a8696c02822"
+  "source_hash": "f93a77a655468f8cc55b174e2d1a71ab4245bfaa3d22c9288c46285aa760a9df"
 }
