@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.8",
+  "Version": "1.0.9",
   "Authors": [
     "Tereza Hrncirova",
     "Martin Augustynek",
@@ -14,11 +14,13 @@
     "Malcik Malcik"
   ],
   "EthicsApprovals": [
-    "Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126. [English: The study was approved by the Ethics Committee, reference number VSB/24/129126.] (T. Hrnčířová, diploma thesis, VSB - Technical University of Ostrava, 2025, section 5.1.4, http://hdl.handle.net/10084/156897; the thesis appendices hold the committee's opinion and the consent form)"
+    "Realizace studie probíhala v souladu s etickými zásadami výzkumu s lidskými subjekty. Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126 (viz příloha D - dokument o vyjádření etické komise).",
+    "English translation (not a quote; from the thesis section 5.1.4, http://hdl.handle.net/10084/156897): The study was carried out in accordance with the ethical principles of research on human subjects. The study was approved by the Ethics Committee, reference number VSB/24/129126 (see Appendix D, the Ethics Committee's opinion document)."
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/records/17735692",
-    "https://doi.org/10.1016/j.rineng.2025.106481"
+    "https://doi.org/10.1016/j.rineng.2025.106481",
+    "http://hdl.handle.net/10084/156897"
   ],
   "SourceDatasets": [
     {
