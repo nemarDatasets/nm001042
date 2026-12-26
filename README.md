@@ -42,7 +42,7 @@ NEMAR BIDS-NIRS copy of a public data release (Zenodo v1, record 17735692, DOI 1
 
 Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, Jana Bahrova, Tomas Zemcik, Malcik Malcik. "Synchronized multimodal dataset for central-autonomic coupling in meditation and rest". https://zenodo.org/records/17735692. This deposit is a signal-identical BIDS conversion of that release.
 
-## Source and licence
+## Source
 
 - Repository: Zenodo, https://doi.org/10.5281/zenodo.17735692 ("Data for: Synchronized multimodal dataset for central-autonomic coupling in meditation and rest")
 - Creators: Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, Jana Bahrova, Tomas Zemcik, Malcik Malcik
@@ -50,13 +50,12 @@ Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, J
 
 ## Ethics
 
-- The Zenodo record itself carries no ethics statement. The approval is documented in the thesis by Bc. Tereza Hrnčířová (VSB - Technical University of Ostrava, 2025; http://hdl.handle.net/10084/156897; file HRN0034_FEI_N0988A060001_2025.pdf). Section 5.1.4 ("Etické aspekty a bezpečnost účastníků") states, verbatim: "Realizace studie probíhala v souladu s etickými zásadami výzkumu s lidskými subjekty. Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126 (viz příloha D - dokument o vyjádření etické komise)." English translation: "The study was carried out in accordance with the ethical principles of research on human subjects. The study was approved by the Ethics Committee, reference number VSB/24/129126 (see Appendix D - the Ethics Committee's opinion document)." The thesis appendices E to G hold the consent form and the Ethics Committee statement. The thesis names prof. Ing. Martin Augustýnek, Ph.D. (Department of Cybernetics and Biomedical Engineering, FEI, VSB-TUO) as the ethics sponsor and applicant; he is also an author of this dataset.
+- The approval is documented in the thesis by Bc. Tereza Hrnčířová (VSB - Technical University of Ostrava, 2025; http://hdl.handle.net/10084/156897; file HRN0034_FEI_N0988A060001_2025.pdf). Section 5.1.4 ("Etické aspekty a bezpečnost účastníků") states, verbatim: "Realizace studie probíhala v souladu s etickými zásadami výzkumu s lidskými subjekty. Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126 (viz příloha D - dokument o vyjádření etické komise)." English translation: "The study was carried out in accordance with the ethical principles of research on human subjects. The study was approved by the Ethics Committee, reference number VSB/24/129126 (see Appendix D - the Ethics Committee's opinion document)." The thesis appendices E to G hold the consent form and the Ethics Committee statement. The thesis names prof. Ing. Martin Augustýnek, Ph.D. (Department of Cybernetics and Biomedical Engineering, FEI, VSB-TUO) as the ethics sponsor and applicant; he is also an author of this dataset.
 - Cohort match between this deposit and the thesis. The thesis documents this exact Zenodo `17735692` cohort, not the separate *Results in Engineering* paper (doi:10.1016/j.rineng.2025.106481), which reports 14 participants:
   - Section 5.1.2 ("Detaily měření", pp. 69-70) reports 8 healthy adult participants (6 men, 2 women, about 25 years old), each measured at least 5 times ("minimálně 40 záznamů" overall). This deposit has 8 participants and 41 recordings (the Zenodo description says 40; the release folder holds 41 session files; see Contents above).
   - Each measurement is about 1 min baseline, 3 min guided breathing meditation (4-2-4-2 or 6-3-6-3 pattern), and about 1 min recovery. This matches the `1-3-1 min` protocol above.
   - The thesis records on a g.Nautilus device with 8 LED emitters and 2 photodetectors, giving 16 fNIRS channels at 250 Hz, in MATLAB/Simulink as a `35 x N` array with rows 2-17 for fNIRS. This matches the 16 fNIRS series and the 250 Hz rate of the release.
 - The Results in Engineering paper cites the same committee approval, but its sentence is not quoted in `EthicsApprovals`, because it describes a different sample.
-- A paper by the same group (doi:10.1016/j.rineng.2025.106481) cites the same committee approval, but reports a different sample (14 participants), so its sentence is not quoted in `EthicsApprovals`.
 
 ## Conversion notes
 
@@ -71,11 +70,11 @@ Tereza Hrncirova, Martin Augustynek, Jan Kubicek, Juliana Alexandra Knocikova, J
 
 ## Directory layout
 
-- `README`: this file.
+- `README.md`: this file.
 - `LICENSE`: the official NEMAR CC-BY-4.0 license text (matches `License` in dataset_description.json).
 - `CHANGES`: version history.
 - `dataset_description.json`: BIDS dataset metadata, including `SourceDatasets` and `EthicsApprovals`.
-- `participants.tsv`: the 8 participants (sub-01 to sub-08).
+- `participants.tsv`, `participants.json`: the 8 participants (sub-01 to sub-08) and the column description.
 - `.bidsignore`, `.gitattributes`, `.gitignore`: repository and BIDS-ignore configuration.
 - `.github/workflows/`: the CI workflows (BIDS validation, version check, PR merge).
 - `.nemar/metadata.json`: NEMAR publication metadata.

@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.10",
+  "Version": "1.0.11",
   "Authors": [
     "Tereza Hrncirova",
     "Martin Augustynek",
@@ -14,8 +14,7 @@
     "Malcik Malcik"
   ],
   "EthicsApprovals": [
-    "Realizace studie probíhala v souladu s etickými zásadami výzkumu s lidskými subjekty. Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126 (viz příloha D - dokument o vyjádření etické komise).",
-    "English translation (not a quote; from the thesis section 5.1.4, http://hdl.handle.net/10084/156897): The study was carried out in accordance with the ethical principles of research on human subjects. The study was approved by the Ethics Committee, reference number VSB/24/129126 (see Appendix D, the Ethics Committee's opinion document)."
+    "Realizace studie probíhala v souladu s etickými zásadami výzkumu s lidskými subjekty. Studie byla schválena Etickou komisí, číslo jednací: VSB/24/129126 (viz příloha D - dokument o vyjádření etické komise)."
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/records/17735692",

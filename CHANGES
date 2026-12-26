@@ -1,3 +1,8 @@
+1.0.11	2026-12-26
+  - Added participants.json describing participant_id.
+  - EthicsApprovals: kept only the verbatim thesis quote; the English translation stays in the README.
+  - README: removed a repeated sentence about the related paper, simplified the ethics and source headings and file list.
+
 1.0.10	2026-12-21
   - Replaced internal pipeline label in dataset_description.json GeneratedBy[1].Name and CHANGES 1.0.0.
   - Bump Version to 1.0.10.
